@@ -43,3 +43,12 @@ Step3: Continue to input to install toolchain
 
 ROS GAZEBO
 https://swiftcam.tistory.com/54
+
+
+make clean
+
+
+source ~/.bashrc
+
+Pixhawk 2:
+make px4_fmu-v3_default
