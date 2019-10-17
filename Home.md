@@ -13,3 +13,32 @@ https://support.mosaicmfg.com/hc/en-us/articles/115004996014-Enabling-USB-Serial
 sudo apt-get install libgconf-2-4
 2.Add yourself to the "dialout" group:
 sudo usermod -a -G dialout hils
+
+update안될때 source list 업데이트 주소를 변경해야함 
+
+
+재부팅없이 재실행하기 source ~/.bashrc
+
+
+컴파일 안될때 // python 패키지 설치 필요
+I have the same error, and then trace back, there is an instruction on the console after doing “source ubuntu_sim_nuttx.sh”
+
+Step1: Inside Ubuntu, open a terminal and input
+“sudo add-apt-repository ppa:team-gcc-arm-embedded/ppa”
+
+Step2: Continue to input
+“sudo apt-get update”
+
+Step3: Continue to input to install toolchain
+“sudo apt-get install gcc-arm-embedded”
+
+"sudo apt-get install python-jinja2"
+"sudo apt-get install python-pip"
+ sudo apt-get install python-empy
+ sudo pip install catkin_pkg
+ sudo pip install numpy toml
+ sudo apt-get install python3-pip
+ sudo apt-get install python-pip
+ sudo pip install pyyaml
+
+
