@@ -52,3 +52,35 @@ source ~/.bashrc
 
 Pixhawk 2:
 make px4_fmu-v3_default
+
+
+
+
+
+ROS/Gazebo 설치 스크립트 실행
+• 좌측 하단의 버튼을 클릭하고 terminal 입력하여 클릭
+• 터미널에 sudo usermod -a -G dialout $USER 입력
+• 로그아웃 후 재 로그인
+• 터미널에 source ~/Downloads/ubuntu_sim_ros_melodic.sh 입력
+• [설치 완료 시까지 대기 - 장시간 소요]
+• 설치 중 터미널에 [sudo] password for [username]: 나오면 [password] 입력
+• 설치 항목: ROS Melodic, Gazebo 9, MAVROS (MAVLink on ROS), PX4 Firmware, 관련 패키지
+
+
+
+이제 src폴더에 가서  PX4 펌웨어를 다운받고 설치해준다.
+ 
+cd ~/catkin_ws/src
+git clone https://github.com/PX4/Firmware.git
+cd Firmware
+git submodule update --init --recursive
+
+자바 8버전을 설치
+sudo add-apt-repository ppa:webupd8team/java
+sudo apt-get update
+sudo apt-get install oracle-java8-installer
+
+이러면 설치과 완료되지만 Jinja2가 설치되지 않아 실행이 되지 않으니 Jinja2를 설치해준다.
+sudo apt-get install python-jinja2
+
+
