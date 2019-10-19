@@ -7,53 +7,26 @@ sudo cp ~/.config/monitors.xml ~gdm/.config/monitors.xml
 sudo chown gdm:gdm ~gdm/.config/monitors.xml
 
 
-QgroundControl linux 버전 설치후 에러
-https://support.mosaicmfg.com/hc/en-us/articles/115004996014-Enabling-USB-Serial-Port-Permissions-on-Linux
-1.Install the following package by entering:
-sudo apt-get install libgconf-2-4
-2.Add yourself to the "dialout" group:
-sudo usermod -a -G dialout hils
-
-update안될때 source list 업데이트 주소를 변경해야함 
+이제 src폴더에 가서  PX4 펌웨어를 다운받고 설치해준다.
+ 
+cd ~/src
+git clone https://github.com/PX4/Firmware.git
+cd Firmware
+git submodule update --init --recursive
 
 
-재부팅없이 재실행하기 source ~/.bashrc
+Common Dependencies
+Update the package list and install the following dependencies for all PX4 build targets.
 
-
-컴파일 안될때 // python 패키지 설치 필요
-I have the same error, and then trace back, there is an instruction on the console after doing “source ubuntu_sim_nuttx.sh”
-
-Step1: Inside Ubuntu, open a terminal and input
-“sudo add-apt-repository ppa:team-gcc-arm-embedded/ppa”
-
-Step2: Continue to input
-“sudo apt-get update”
-
-Step3: Continue to input to install toolchain
-“sudo apt-get install gcc-arm-embedded”
-
-"sudo apt-get install python-jinja2"
-"sudo apt-get install python-pip"
- sudo apt-get install python-empy
- sudo pip install catkin_pkg
- sudo pip install numpy toml
- sudo apt-get install python3-pip
- sudo apt-get install python-pip
- sudo pip install pyyaml
-
-ROS GAZEBO
-https://swiftcam.tistory.com/54
-
-
-make clean
-
-
-source ~/.bashrc
-
-Pixhawk 2:
-make px4_fmu-v3_default
-
-
+sudo add-apt-repository ppa:george-edison55/cmake-3.x -y
+sudo apt-get update
+sudo apt-get install python-argparse git-core wget zip \
+    python-empy qtcreator cmake build-essential genromfs -y
+# required python packages
+sudo apt-get install python-dev -y
+sudo apt-get install python-pip
+sudo -H pip install pandas jinja2
+pip install pyserial
 
 
 
@@ -68,27 +41,30 @@ ROS/Gazebo 설치 스크립트 실행
 
 
 
-이제 src폴더에 가서  PX4 펌웨어를 다운받고 설치해준다.
- 
-cd ~/catkin_ws/src
-git clone https://github.com/PX4/Firmware.git
-cd Firmware
-git submodule update --init --recursive
+QgroundControl linux 버전 설치후 에러
+https://support.mosaicmfg.com/hc/en-us/articles/115004996014-Enabling-USB-Serial-Port-Permissions-on-Linux
+1.Install the following package by entering:
+sudo apt-get install libgconf-2-4
+2.Add yourself to the "dialout" group:
+sudo usermod -a -G dialout hils
 
-자바 8버전을 설치
-sudo add-apt-repository ppa:webupd8team/java
-sudo apt-get update
-sudo apt-get install oracle-java8-installer
-
-이러면 설치과 완료되지만 Jinja2가 설치되지 않아 실행이 되지 않으니 Jinja2를 설치해준다.
-sudo apt-get install python-jinja2
+update안될때 source list 업데이트 주소를 변경해야함 
 
 
-sudo add-apt-repository ppa:george-edison55/cmake-3.x -y
-sudo apt-get update
-sudo apt-get install python-argparse git-core wget zip \
-          python-empy qtcreator cmake build-essential genromfs -y
+재부팅없이 재실행하기 source ~/.bashrc
 
-sudo apt-get install ant protobuf-compiler libeigen3-dev libopencv-dev openjdk-8-jdk openjdk-8-jre clang-3.5 lldb-3.5 -y
+
+
+make clean
+source ~/.bashrc
+Pixhawk 2:
+make px4_fmu-v3_default
+
+
+
+
+
+
+
 
 
