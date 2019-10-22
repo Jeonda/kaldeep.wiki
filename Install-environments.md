@@ -49,3 +49,9 @@ make px4_fmu-v3_default
 git describe --always --tags
 git checkout v1.9.0
 make px4_sitl_default gazebo
+
+QGroundcontrol
+sudo apt install gstreamer1.0-plugins-bad gstreamer1.0-libav -y
+Download QGroundControl.AppImage.
+chmod +x ./QGroundControl.AppImage
+./QGroundControl.AppImage  (or double click)
