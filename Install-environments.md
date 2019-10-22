@@ -31,6 +31,7 @@ bash
    ./build.sh
 
 px4-melodic sh install
+https://raw.githubusercontent.com/PX4/Devguide/v1.9.0/build_scripts/ubuntu_sim_ros_melodic.sh
 make dir src
 git clone https://github.com/PX4/Firmware.git
 
