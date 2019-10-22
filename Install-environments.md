@@ -55,3 +55,15 @@ sudo apt install gstreamer1.0-plugins-bad gstreamer1.0-libav -y
 Download QGroundControl.AppImage.
 chmod +x ./QGroundControl.AppImage
 ./QGroundControl.AppImage  (or double click)
+
+
+
+grub 문제 발생시
+우분투 설치 usb 로 부팅
+sudo add-apt-repository ppa:yannubuntu/boot-repair
+sudo apt-get update
+sudo apt-get install boot-repair -y
+sudo boot-repair
+
+윈도우 명령 프롬프트 창을 관리자 권한
+bcdedit /set {bootmgr} path \EFI\ubuntu\shimx64.efi
