@@ -39,19 +39,6 @@ git clone https://github.com/PX4/Firmware.git
 make clean
 git submodule update --init --recursive
 
-sudo apt-get update
-sudo apt-get install git zip qtcreator cmake \
-    build-essential genromfs ninja-build exiftool -y
-sudo apt-get install python-argparse \
-    python-empy python-toml python-numpy python-yaml \
-    python-dev python-pip -y
-sudo -H pip install --upgrade pip 
-sudo -H pip install pandas jinja2 pyserial cerberus
-
-sudo apt install gcc-arm-none-eabi
-
-
-make px4_fmu-v3_default
 
 git describe --always --tags
 git checkout v1.9.0
