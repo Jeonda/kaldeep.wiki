@@ -9,7 +9,7 @@ sudo add-apt-repository ppa:umang/indicator-stickynotes
 sudo apt-get update 
 sudo apt-get install indicator-stickynotes
 
-sudo usermode -a -G dialout hils
+sudo usermod -a -G dialout hils
 sudo apt-get remove modemmanager
 
 
