@@ -5,9 +5,11 @@ sudo apt-get update
 sudo apt-get upgrade
 sudo apt-get install gparted
 
-sudo add-apt-repository ppa:umang/indicator-stickynotes sudo apt-get update sudo apt-get install indicator-stickynotes
+sudo add-apt-repository ppa:umang/indicator-stickynotes 
+sudo apt-get update 
+sudo apt-get install indicator-stickynotes
 
-sudo -a -G dialout hils
+sudo usermode -a -G dialout hils
 sudo apt-get remove modemmanager
 
 
