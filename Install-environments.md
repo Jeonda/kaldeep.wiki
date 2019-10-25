@@ -61,3 +61,9 @@ sudo boot-repair
 
 윈도우 명령 프롬프트 창을 관리자 권한
 bcdedit /set {bootmgr} path \EFI\ubuntu\shimx64.efi
+
+
+
+px4+gazebo+qgroundcontrol
+http://stmoon.github.io/hils-hardware-in-the-loop-siseutem-gucughagi/index.html
+$ make posix_sitl_default gazebo_iris
