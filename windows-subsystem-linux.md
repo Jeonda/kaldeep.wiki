@@ -15,6 +15,15 @@ mkdir src
 cd src 
 git clone https://github.com/PX4/Firmware.git
 
+git submodule sync --recursive
+git submodule update --init --recursive
+
+
+sudo apt-get install python-jinja2
+git describe --always --tags git checkout v1.9.0 make px4_sitl_default gazebo
+
+
+
 make clean git submodule update --init --recursive
 
 git describe --always --tags git checkout v1.9.0 make px4_sitl_default gazebo
