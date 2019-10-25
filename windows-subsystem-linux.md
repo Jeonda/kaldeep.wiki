@@ -6,3 +6,20 @@ Linux용 Windows 하위 시스템을 체크한다.
 sudo apt-get update // sudo apt-get upgrade
 sudo apt-get install git
 
+
+C:\Users\HILS\AppData\Local\Packages\CanonicalGroupLimited.Ubuntu18.04onWindows_79rhkp1fndgsc\LocalState\rootfs\home\deep
+이곳에 아래 파일 복사 붙여넣기 
+
+px4-melodic sh install https://raw.githubusercontent.com/PX4/Devguide/v1.9.0/build_scripts/ubuntu_sim_ros_melodic.sh source ubuntu_sim_ros_melodic.sh 
+make dir src 
+cd src 
+git clone https://github.com/PX4/Firmware.git
+
+make clean git submodule update --init --recursive
+
+git describe --always --tags git checkout v1.9.0 make px4_sitl_default gazebo
+
+QGroundcontrol sudo apt install gstreamer1.0-plugins-bad gstreamer1.0-libav -y Download QGroundControl.AppImage. chmod +x ./QGroundControl.AppImage ./QGroundControl.AppImage (or double click)
+
+
+
