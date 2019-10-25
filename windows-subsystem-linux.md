@@ -21,14 +21,18 @@ git submodule update --init --recursive
 
 sudo apt-get install python-jinja2
 git describe --always --tags git checkout v1.9.0 make px4_sitl_default gazebo
+sudo add-apt-repository ppa:george-edison55/cmake-3.x -y sudo apt-get update sudo apt-get install python-argparse git-core wget zip
+python-empy qtcreator cmake build-essential genromfs -y
+
+required python packages
+sudo apt-get install python-dev -y sudo apt-get install python-pip sudo -H pip install pandas jinja2 pip install pyserial
 
 
 
-make clean git submodule update --init --recursive
 
+make clean 
 git describe --always --tags git checkout v1.9.0 make px4_sitl_default gazebo
 
-QGroundcontrol sudo apt install gstreamer1.0-plugins-bad gstreamer1.0-libav -y Download QGroundControl.AppImage. chmod +x ./QGroundControl.AppImage ./QGroundControl.AppImage (or double click)
 
 
 make posix_sitl_default gazebo_iris
