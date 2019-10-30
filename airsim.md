@@ -5,3 +5,9 @@ VS 2017 커뮤니케이션 버전 설치
 CMake를 다운로드 한다(https://cmake.org/download/). 설치 옵션에서 시스템 경로에 CMake를 추가한다(Default는 추가하지 않는다로 되어있음). CMake 설치가 완료되면, 컴퓨터를 한번 껐다 다시 켜는 것이 좋다. 그렇지 않으면 AirSim을 빌드시켰을 때, CMake를 찾지 못했다는 오류가 뜰 수 있다. 
 
 mavlink_sha256.h, half.h 파일과 관련되어 'object' 파일이 없다는 오류가 발생할 수 있다. 이것은 비주얼 스튜디오를 한글판으로 사용하여 생기는 오류이다. 문제가 생긴 파일을 비주얼 스튜디오로 열어준다. 그리고 [파일] - [다른 이름으로 저장]을 눌러 저장 옵션에서 [인코딩하여 저장]을 누른다. 그리고 [인코딩]을 유니코드 1200으로 하여 저장한다. 
+
+Install Visual Studio 2017.
+Make sure to select VC++ and Windows SDK 8.1 while installing VS 2017.
+Start x64 Native Tools Command Prompt for VS 2017.
+Clone the repo: git clone https://github.com/Microsoft/AirSim.git, and go the AirSim directory by cd AirSim.
+Run build.cmd from the command line. This will create ready to use plugin bits in the Unreal\Plugins folder that can be dropped into any Unreal project.
