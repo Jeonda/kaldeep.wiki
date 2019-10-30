@@ -10,7 +10,10 @@ sudo usermod -a -G dialout hils sudo apt-get remove modemmanager
 C:\Users\HILS\AppData\Local\Packages\CanonicalGroupLimited.Ubuntu18.04onWindows_79rhkp1fndgsc\LocalState\rootfs\home\deep
 이곳에 아래 파일 복사 붙여넣기 
 
-px4-melodic sh install https://raw.githubusercontent.com/PX4/Devguide/v1.9.0/build_scripts/ubuntu_sim_ros_melodic.sh source ubuntu_sim_ros_melodic.sh 
+
+px4-melodic sh install https://raw.githubusercontent.com/PX4/Devguide/v1.9.0/build_scripts/ubuntu_sim_ros_melodic.sh 
+sudo chmod a+rwx /path/to/file 파일이름
+source ubuntu_sim_ros_melodic.sh 
 mkdir src 
 cd src 
 git clone https://github.com/PX4/Firmware.git
