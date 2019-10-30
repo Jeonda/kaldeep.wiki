@@ -5,7 +5,7 @@ Linux용 Windows 하위 시스템을 체크한다.
 
 sudo apt-get update // sudo apt-get upgrade
 sudo apt-get install git
-
+sudo usermod -a -G dialout hils sudo apt-get remove modemmanager
 
 C:\Users\HILS\AppData\Local\Packages\CanonicalGroupLimited.Ubuntu18.04onWindows_79rhkp1fndgsc\LocalState\rootfs\home\deep
 이곳에 아래 파일 복사 붙여넣기 
