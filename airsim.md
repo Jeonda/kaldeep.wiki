@@ -11,3 +11,12 @@ Make sure to select VC++ and Windows SDK 8.1 while installing VS 2017.
 Start x64 Native Tools Command Prompt for VS 2017.
 Clone the repo: git clone https://github.com/Microsoft/AirSim.git, and go the AirSim directory by cd AirSim.
 Run build.cmd from the command line. This will create ready to use plugin bits in the Unreal\Plugins folder that can be dropped into any Unreal project.
+
+
+https://github.com/microsoft/airsim/blob/master/docs/unreal_upgrade.md
+
+For Windows Users
+Install Visual Studio 2017 with VC++, Python and C#.
+Install UE 4.18 through Epic Games Launcher.
+Start x64 Native Tools Command Prompt for VS 2017 and navigate to AirSim repo.
+Run clean_rebuild.bat to remove all unchecked/extra stuff and rebuild everything.
