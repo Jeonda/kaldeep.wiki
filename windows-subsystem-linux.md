@@ -39,12 +39,13 @@ pip install pyserial
 sudo pip install numpy toml
 
 make clean 
-git describe --always --tags git checkout v1.9.0 make px4_sitl_default gazebo
+git describe --always --tags git checkout v1.8.2 make px4_sitl_default gazebo
 
 
 
 make posix_sitl_default gazebo_iris
 
+make posix_sitl_ekf2 none_iris
 
 wsl 
 https://github.com/microsoft/WSL/issues/3368
