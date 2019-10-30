@@ -20,3 +20,6 @@ Install Visual Studio 2017 with VC++, Python and C#.
 Install UE 4.18 through Epic Games Launcher.
 Start x64 Native Tools Command Prompt for VS 2017 and navigate to AirSim repo.
 Run clean_rebuild.bat to remove all unchecked/extra stuff and rebuild everything.
+
+
+build --no-full-poly-car
