@@ -49,3 +49,26 @@ make posix_sitl_ekf2 none_iris
 
 wsl 
 https://github.com/microsoft/WSL/issues/3368
+
+
+
+Common Dependencies
+Update the package list and install the following dependencies for all PX4 build targets.
+
+sudo apt-get update -y
+sudo apt-get install git zip qtcreator cmake \
+    build-essential genromfs ninja-build exiftool -y
+
+# Install xxd (package depends on version)
+which xxd || sudo apt install xxd -y || sudo apt-get install vim-common --no-install-recommends -y
+
+# Required python packages
+sudo apt-get install python-argparse \
+    python-empy python-toml python-numpy python-yaml \
+    python-dev python-pip -y
+sudo -H pip install --upgrade pip 
+sudo -H pip install pandas jinja2 pyserial cerberus
+You may also wish to install pyulog. This is is a useful python package that contains scripts to parse ULog files and display them.
+
+# optional python tools
+sudo -H pip install pyulog
