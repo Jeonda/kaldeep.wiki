@@ -29,6 +29,7 @@ git submodule update --init --recursive
 
 make clean 
 
+make px4_sitl_default
 make posix_sitl_ekf2 none_iris
 
 
