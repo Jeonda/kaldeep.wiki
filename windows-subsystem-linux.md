@@ -62,3 +62,10 @@ You may also wish to install pyulog. This is is a useful python package that con
 
 # optional python tools
 sudo -H pip install pyulog
+
+
+
+가제보나 GUI 화면을 이용하려면 
+ GUI 화면 이용시 vcxsrv 를 이용하는 방법과 xming 를 이용하는 방법이 있는데, vcxsrv  가 OpenGL과 연동
+
+AirSim 의 settings.json 은 문서-airsim 내 파일 사용
