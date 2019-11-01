@@ -37,3 +37,7 @@ build --no-full-poly-car
 
 
 
+
+
+https://github.com/PX4/Devguide/blob/master/en/simulation/README.md
+https://github.com/PX4/Devguide/blob/master/en/simulation/hitl.md
