@@ -21,7 +21,8 @@ git clone https://github.com/PX4/Firmware.git
 
 
 
-git describe --always --tags git checkout v1.9.0 make px4_sitl_default gazebo
+git describe --always --tags git checkout v1.8.2 
+
 
 git submodule sync --recursive
 
