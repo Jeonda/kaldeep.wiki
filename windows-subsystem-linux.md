@@ -83,3 +83,16 @@ make distclean
 sitl + gazebo 
 https://discuss.px4.io/t/running-gazebo-and-px4-sitl-in-different-machines/2609/3
 
+
+
+
+ignition problem
+I solved it.
+
+You need to change ~/.ignition/fuel/config.yaml as following.
+
+url: https://api.ignitionfuel.org
+to
+
+url: https://api.ignitionrobotics.org
+Best,
