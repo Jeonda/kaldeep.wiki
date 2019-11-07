@@ -78,3 +78,8 @@ Many build problems are caused by either mismatching submodules or an incomplete
 
 git submodule update --recursive
 make distclean
+
+
+sitl + gazebo 
+https://discuss.px4.io/t/running-gazebo-and-px4-sitl-in-different-machines/2609/3
+
