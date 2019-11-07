@@ -70,3 +70,11 @@ sudo -H pip install pyulog
  GUI 화면 이용시 vcxsrv 를 이용하는 방법과 xming 를 이용하는 방법이 있는데, vcxsrv  가 OpenGL과 연동
 
 AirSim 의 settings.json 은 문서-airsim 내 파일 사용
+
+
+
+General Build Errors
+Many build problems are caused by either mismatching submodules or an incompletely cleaned-up build environment. Updating the submodules and doing a distclean can fix these kinds of errors:
+
+git submodule update --recursive
+make distclean
