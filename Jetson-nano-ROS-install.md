@@ -1,3 +1,5 @@
+H/W 케이블 연결 http://brisbaneroboticsclub.id.au/connect-nvidia-nano-to-pixhawk/
+
 http://brisbaneroboticsclub.id.au/install-mavros-in-nvidia-nano/
 
 
