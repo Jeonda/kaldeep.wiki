@@ -1,3 +1,6 @@
+http://brisbaneroboticsclub.id.au/install-mavros-in-nvidia-nano/
+
+
 https://www.stereolabs.com/blog/ros-and-nvidia-jetson-nano/
 
 $ sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
