@@ -3,15 +3,6 @@ http://brisbaneroboticsclub.id.au/install-mavros-in-nvidia-nano/
 
 https://www.stereolabs.com/blog/ros-and-nvidia-jetson-nano/
 
-$ sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
-$ sudo apt-key adv --keyserver 'hkp://keyserver.ubuntu.com:80' --recv-key C1CF6E31E6BADE8868B172B4F42ED6FBAB17C654
-$ sudo apt update
-$ sudo apt install ros-melodic-desktop
-$ sudo rosdep init 
-$ rosdep update
-$ echo "source /opt/ros/melodic/setup.bash" >> ~/.bashrc 
-$ source ~/.bashrc
-
 Configure a catkin workspace
 $ sudo apt-get install cmake python-catkin-pkg python-empy python-nose python-setuptools libgtest-dev python-rosinstall python-rosinstall-generator python-wstool build-essential git
 $ mkdir -p ~/catkin_ws/src 
@@ -30,5 +21,6 @@ sudo gedit opt/ros/melodic/share/mavros/launch/px4.launch
 ttyTHS1:속도 설정
 
 이후 
-roslaunch mavros px4.launch
-rostopic echo /mavros/data/imu
+sudo chmod666 /dev/ttyTHS1  - 권한설정
+roslaunch mavros px4.launch - 실행
+rostopic echo /mavros/imu/data - 예시 데이터
