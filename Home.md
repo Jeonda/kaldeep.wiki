@@ -72,6 +72,18 @@ sticky note
 >> sudo apt-get update
 >> sudo apt-get install indicator-stickynotes
 
+
+
+ROS-Kinetic install
+sudo git clone https://github.com/JetsonHacksNano/installROS.git
+cd installROS/
+./installROS.sh -p ros-melodic-desktop -p ros-melodic-rgbd-launch
+cd
+sudo apt-get install ros-melodic-mavros ros-melodic-mavros-extras
+
+
+
+
 PX4-GAZEBO-SILT-ROS-OFFBOARD
 
 Terminal #1
