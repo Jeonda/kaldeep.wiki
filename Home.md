@@ -12,8 +12,11 @@ sudo chown gdm:gdm ~gdm/.config/monitors.xml
 cd ~/src
 git clone https://github.com/PX4/Firmware.git
 cd Firmware
+git tag –l
+git checkout v1.9.0
 git submodule update --init --recursive
 
+make px4_sitl_default gazebo
 
 Common Dependencies
 Update the package list and install the following dependencies for all PX4 build targets.
@@ -68,5 +71,25 @@ sticky note
 >> sudo add-apt-repository ppa:umang/indicator-stickynotes
 >> sudo apt-get update
 >> sudo apt-get install indicator-stickynotes
+
+PX4-GAZEBO-SILT-ROS-OFFBOARD
+
+Terminal #1
+$roscore
+Terminal #2
+$make px4_sitl_default gazebo
+Terminal #3
+$roslaunch modudculab_ros ctrl_pos_gazebo.launch fcu_url:="udp://:14540@127.0.0.1:14557"
+Terminal #4 command
+$rosrun mavros mavsafety arm
+$rosrun mavros mavsys mode -c OFFBOARD
+
+
+
+
+
+
+
+
 
 
