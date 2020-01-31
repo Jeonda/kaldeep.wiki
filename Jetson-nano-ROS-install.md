@@ -19,7 +19,7 @@ https://dev.px4.io/v1.9.0/en/ros/mavros_installation.html
 
 
 
-sudo gedit opt/ros/melodic/share/mavros/launch/px4.launch 
+sudo gedit /opt/ros/melodic/share/mavros/launch/px4.launch 
 ttyTHS1:속도 설정
 
 이후 
