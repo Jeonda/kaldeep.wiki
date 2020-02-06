@@ -98,6 +98,8 @@ Terminal #4 command
 $rosrun mavros mavsafety arm
 $rosrun mavros mavsys mode -c OFFBOARD
 
+git clone https://github.com/Jaeyoung-Lim/modudculab_ros.git
+
 
 
 
