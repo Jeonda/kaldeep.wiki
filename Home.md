@@ -80,7 +80,11 @@ ROS-Kinetic install
 sudo git clone https://github.com/JetsonHacksNano/installROS.git
 cd installROS/
 ./installROS.sh -p ros-melodic-desktop -p ros-melodic-rgbd-launch
-cd
+
+wget https://raw.githubusercontent.com/mavlink/mavros/master/mavros/scripts/install_geographiclib_datasets.sh
+./install_geographiclib_datasets.sh
+sudo chmod 777 ./install_geographiclib_datasets.sh
+sudo ./install_geographiclib_datasets.sh
 sudo apt-get install ros-melodic-mavros ros-melodic-mavros-extras
 
 
