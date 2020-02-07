@@ -96,8 +96,6 @@ Terminal #3
 $roslaunch modudculab_ros ctrl_pos_gazebo.launch fcu_url:="udp://:14540@127.0.0.1:14557"
 catkin build modudculab_ros
 
-
-
 Terminal #4 command
 $rosrun mavros mavsafety arm
 $rosrun mavros mavsys mode -c OFFBOARD
