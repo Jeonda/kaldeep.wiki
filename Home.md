@@ -106,6 +106,7 @@ $roscore
 Terminal #2
 $make px4_sitl_default gazebo
 Terminal #3
+$source ~/catkin_ws/devel/setup.bash
 $roslaunch modudculab_ros ctrl_pos_gazebo.launch fcu_url:="udp://:14540@127.0.0.1:14557"
 catkin build modudculab_ros
 
