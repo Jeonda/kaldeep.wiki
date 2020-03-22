@@ -2,6 +2,9 @@ Welcome to the kaldeep wiki!
 ㅎㅏㄴㄱㅡㄹㅋㅣ 
 https://studyfourshare.blogspot.com/2019/04/linux-ubuntu.html
 
+ㅋㅡㄹㅗㅁ ㅅㅓㄹㅊㅣ
+https://snrnsnrnd.tistory.com/15
+
 Ubuntu 18.04 설치 시 
 멀티모니터에 따라 화면 해상도가 이상할때 
 https://askubuntu.com/questions/1043337/ubuntu-18-04-login-screen-display-settings
