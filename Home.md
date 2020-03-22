@@ -1,6 +1,6 @@
 Welcome to the kaldeep wiki!
 ㅎㅏㄴㄱㅡㄹㅋㅣ 
-https://omnil.tistory.com/155
+https://studyfourshare.blogspot.com/2019/04/linux-ubuntu.html
 
 Ubuntu 18.04 설치 시 
 멀티모니터에 따라 화면 해상도가 이상할때 
