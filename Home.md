@@ -71,7 +71,7 @@ ROS/Gazebo 설치 스크립트 실행
 • 좌측 하단의 버튼을 클릭하고 terminal 입력하여 클릭
 • 터미널에 sudo usermod -a -G dialout $USER 입력
 • 로그아웃 후 재 로그인
-https://raw.githubusercontent.com/PX4/Devguide/v1.9.0/build_scripts/ubuntu_sim_ros_melodic.sh
+https://raw.githubusercontent.cosudo apt-get install indicator-stickynotesm/PX4/Devguide/v1.9.0/build_scripts/ubuntu_sim_ros_melodic.sh
 • 터미널에 source ~/Downloads/ubuntu_sim_ros_melodic.sh 입력
 • [설치 완료 시까지 대기 - 장시간 소요]
 • 설치 중 터미널에 [sudo] password for [username]: 나오면 [password] 입력
@@ -109,6 +109,7 @@ PX4-GAZEBO-SILT-ROS-OFFBOARD
 Terminal #1
 $roscore
 Terminal #2
+$cd src/Firmware
 $make px4_sitl_default gazebo
 Terminal #3
 $source ~/catkin_ws/devel/setup.bash
