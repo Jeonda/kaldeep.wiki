@@ -31,11 +31,9 @@ pip install pyserial
 
 
 QgroundControl linux 버전 설치후 에러
-https://support.mosaicmfg.com/hc/en-us/articles/115004996014-Enabling-USB-Serial-Port-Permissions-on-Linux
-1.Install the following package by entering:
-sudo apt-get install libgconf-2-4
-2.Add yourself to the "dialout" group:
-sudo usermod -a -G dialout hils
+https://docs.qgroundcontrol.com/en/getting_started/download_and_install.html
+chmod +x ./QGroundControl.AppImage
+./QGroundControl.AppImage  (or double click)
 
 update안될때 source list 업데이트 주소를 변경해야함 
 
@@ -58,20 +56,11 @@ sticky note
 >> sudo apt-get update
 >> sudo apt-get install indicator-stickynotes
 
-
-ROS-Kinetic install
-sudo git clone https://github.com/JetsonHacksNano/installROS.git
-cd installROS/
-./installROS.sh -p ros-melodic-desktop -p ros-melodic-rgbd-launch
-
-
-
-
 ROS/Gazebo 설치 스크립트 실행
 • 좌측 하단의 버튼을 클릭하고 terminal 입력하여 클릭
 • 터미널에 sudo usermod -a -G dialout $USER 입력
 • 로그아웃 후 재 로그인
-https://raw.githubusercontent.cosudo apt-get install indicator-stickynotesm/PX4/Devguide/v1.9.0/build_scripts/ubuntu_sim_ros_melodic.sh
+https://raw.githubusercontent.com/PX4/Devguide/v1.9.0/build_scripts/ubuntu_sim_ros_melodic.sh
 • 터미널에 source ~/Downloads/ubuntu_sim_ros_melodic.sh 입력
 • [설치 완료 시까지 대기 - 장시간 소요]
 • 설치 중 터미널에 [sudo] password for [username]: 나오면 [password] 입력
@@ -102,6 +91,14 @@ cd ~/catkin_ws
 catkin init
 wstool init src
 catkin build
+
+
+Serial 설정 확인
+sudo gedit /opt/ros/melodic/share/mavros/launch/px4.launch 
+<arg name=”fcu_url” default=”/dev/ttyTHS1:115200” /> 에서 ttyTHS1:속도 설정변경 THS1은 TELEM1 
+
+
+
 
 
 PX4-GAZEBO-SILT-ROS-OFFBOARD
