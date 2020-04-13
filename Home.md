@@ -24,8 +24,15 @@ sudo apt-get install python-pip
 sudo -H pip install pandas jinja2
 pip install pyserial
 
-
-
+#cmake 3.11 downloads
+sudo apt remove cmake
+https://cmake.org/files/v3.11/cmake-3.11.0.tar.gz
+tar -zxvf cmake-3.11.0.tar.gz
+cd cmake-3.11.0
+./bootstrap
+make
+sudo make install
+cmake --version
 
 
 
@@ -91,6 +98,9 @@ cd ~/catkin_ws
 catkin init
 wstool init src
 catkin build
+
+error
+pip install future
 
 
 Serial 설정 확인
