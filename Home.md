@@ -129,6 +129,21 @@ git clone https://github.com/Jaeyoung-Lim/modudculab_ros.git
 
 
 
+sudo edit /opt/ros/melodic/shaare/mavros/launch/px4.launch
+
+ssh djeon@192.168.0.15
+
+sudo chmod 666 /dev/ttyTHS1
+roslaunch mavros px4.launch
+
+rostopic list
+rostopic echo /mavros/imu/data
+rosrun offboard_drone offboard_node
+
+roslaunch modedculab_ros ctrl_pos_gazebo.launch
+
+
+
 
 
 
