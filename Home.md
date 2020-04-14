@@ -11,29 +11,6 @@ https://askubuntu.com/questions/1043337/ubuntu-18-04-login-screen-display-settin
 sudo cp ~/.config/monitors.xml ~gdm/.config/monitors.xml
 sudo chown gdm:gdm ~gdm/.config/monitors.xml
 
-Common Dependencies
-Update the package list and install the following dependencies for all PX4 build targets.
-
-sudo add-apt-repository ppa:george-edison55/cmake-3.x -y
-sudo apt-get update
-sudo apt-get install python-argparse git-core wget zip \
-    python-empy qtcreator cmake build-essential genromfs -y
-# required python packages
-sudo apt-get install python-dev -y
-sudo apt-get install python-pip
-sudo -H pip install pandas jinja2
-pip install pyserial
-
-#cmake 3.11 downloads
-sudo apt remove cmake
-https://cmake.org/files/v3.11/cmake-3.11.0.tar.gz
-tar -zxvf cmake-3.11.0.tar.gz
-cd cmake-3.11.0
-./bootstrap
-make
-sudo make install
-cmake --version
-
 
 
 
@@ -46,15 +23,6 @@ update안될때 source list 업데이트 주소를 변경해야함
 
 
 재부팅없이 재실행하기 source ~/.bashrc
-
-
-
-make clean
-source ~/.bashrc
-Pixhawk 2:
-make px4_fmu-v3_default
-
-
 
 
 터미널
@@ -73,6 +41,33 @@ https://raw.githubusercontent.com/PX4/Devguide/v1.9.0/build_scripts/ubuntu_sim_r
 • 설치 중 터미널에 [sudo] password for [username]: 나오면 [password] 입력
 • 설치 항목: ROS Melodic, Gazebo 9, MAVROS (MAVLink on ROS), PX4 Firmware, 관련 패키지
 
+error 발생시  18.04는 melodic 권장
+sudo apt-get install ros-melodic-geographic-msgs
+sudo apt-get install libgeographic-dev ros-melodic-geographic-msgs
+pip install future
+
+Common Dependencies
+Update the package list and install the following dependencies for all PX4 build targets.
+sudo add-apt-repository ppa:george-edison55/cmake-3.x -y
+sudo apt-get update
+sudo apt-get install python-argparse git-core wget zip \
+    python-empy qtcreator cmake build-essential genromfs -y
+# required python packages
+sudo apt-get install python-dev -y
+sudo apt-get install python-pip
+sudo -H pip install pandas jinja2
+pip install pyserial
+
+#cmake 3.11 downloads
+sudo apt remove cmake
+https://cmake.org/files/v3.11/cmake-3.11.0.tar.gz
+tar -zxvf cmake-3.11.0.tar.gz
+cd cmake-3.11.0
+./bootstrap
+makesudo add-apt-repository ppa:umang/indicator-stickynotes
+sudo make install
+cmake --version
+
 PX4
 이제 src폴더에 가서  PX4 펌웨어를 다운받고 설치해준다.
 cd ~/src
@@ -83,7 +78,7 @@ git checkout v1.9.0
 git submodule update --init --recursive
 make px4_sitl_default gazebo
 
-
+//위에 패키지 안될때..
 MAVROS
 https://dev.px4.io/v1.9.0/en/ros/mavros_installation.html
 sudo apt-get install ros-melodic-mavros ros-melodic-mavros-extras
@@ -91,7 +86,16 @@ wget https://raw.githubusercontent.com/mavlink/mavros/master/mavros/scripts/inst
 ./install_geographiclib_datasets.sh
 sudo chmod 777 ./install_geographiclib_datasets.sh
 sudo ./install_geographiclib_datasets.sh
+
+
 sudo apt-get install ros-melodic-mavros ros-melodic-mavros-extras
+rosinstall_generator --rosdistro melodic mavlink | tee /tmp/mavros.rosinstall
+rosinstall_generator --upstream mavros | tee -a /tmp/mavros.rosinstall
+wstool merge -t src /tmp/mavros.rosinstall
+wstool update -t src -j4
+rosdep install --from-paths src --ignore-src -y
+./src/mavros/mavros/scripts/install_geographiclib_datasets.sh
+
 
 mkdir -p ~/catkin_ws/src
 cd ~/catkin_ws
@@ -99,16 +103,9 @@ catkin init
 wstool init src
 catkin build
 
-error
-pip install future
-
-
 Serial 설정 확인
 sudo gedit /opt/ros/melodic/share/mavros/launch/px4.launch 
 <arg name=”fcu_url” default=”/dev/ttyTHS1:115200” /> 에서 ttyTHS1:속도 설정변경 THS1은 TELEM1 
-
-
-
 
 
 PX4-GAZEBO-SILT-ROS-OFFBOARD
