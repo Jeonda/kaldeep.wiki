@@ -1,7 +1,11 @@
 H/W 케이블 연결 http://brisbaneroboticsclub.id.au/connect-nvidia-nano-to-pixhawk/
 
 http://brisbaneroboticsclub.id.au/install-mavros-in-nvidia-nano/
-
+sudo git clone https://github.com/JetsonHacksNano/installROS.git
+$cd installROS/
+$./installROS.sh -p ros-melodic-desktop -p ros-melodic-rgbd-launch
+$cd
+$sudo apt-get install ros-melodic-mavros ros-melodic-mavros-extras
 
 https://www.stereolabs.com/blog/ros-and-nvidia-jetson-nano/
 
