@@ -1,4 +1,14 @@
+
+sudo vi /etc/apt/sources.list
+%s/kr.archive.ubuntu.com/ftp.daumkakao.com
+:%s/ports-ubuntu/ubuntu
+
+
+
 H/W 케이블 연결 http://brisbaneroboticsclub.id.au/connect-nvidia-nano-to-pixhawk/
+
+
+
 
 http://brisbaneroboticsclub.id.au/install-mavros-in-nvidia-nano/
 sudo git clone https://github.com/JetsonHacksNano/installROS.git
