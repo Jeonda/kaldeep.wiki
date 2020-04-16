@@ -147,6 +147,12 @@ roslaunch modedculab_ros ctrl_pos_gazebo.launch
 
 
 
+만약 px4 타겟에 대한 옵션을 모르면 아래와 같이 조회할 수 있다.
+$ make list_config_targets
+다음으로 붙는 옵션은 Viewer, Model, Debugger에 대한 옵션이다. Viewer는 Jmavsim 또는 Gazebo 어는것을 Simulator로 쓸것인가이고, Model은 iris, vtol, tailsitter등 여러 종류가 있다. debugger는 ide, gdb등의 디버깅 툴을 말한다. 
+이에 대한 옵션을 보고 싶으면 아래와 같이 입력하면 된다.
+$ make px4_sitl list_vmd_make_targets
+
 
 
 
