@@ -120,6 +120,10 @@ $source ~/catkin_ws/devel/setup.bash
 $roslaunch modudculab_ros ctrl_pos_gazebo.launch fcu_url:="udp://:14540@127.0.0.1:14557"
 catkin build modudculab_ros
 
+$catkin build offboard_drone
+$roslaunch offboard_drone offboard_node
+
+
 Terminal #4 command
 $rosrun mavros mavsafety arm
 $rosrun mavros mavsys mode -c OFFBOARD
