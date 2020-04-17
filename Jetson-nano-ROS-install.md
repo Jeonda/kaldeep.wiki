@@ -50,4 +50,4 @@ https://opencourse.tistory.com/221
 git clone https://github.com/JetsonHacksNano/installVSCode.git
 cd installVSCode
 ./installVSCode.sh
-
+code-oss
