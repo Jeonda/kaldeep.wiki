@@ -43,3 +43,11 @@ ttyTHS1:속도 설정
 sudo chmod666 /dev/ttyTHS1  - 권한설정
 roslaunch mavros px4.launch - 실행
 rostopic echo /mavros/imu/data - 예시 데이터
+
+
+VSCODE IDE install
+https://opencourse.tistory.com/221
+git clone https://github.com/JetsonHacksNano/installVSCode.git
+cd installVSCode
+./installVSCode.sh
+
