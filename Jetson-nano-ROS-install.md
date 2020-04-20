@@ -54,3 +54,6 @@ git clone https://github.com/JetsonHacksNano/installVSCode.git
 cd installVSCode
 ./installVSCode.sh
 code-oss
+
+
+https://robertchoi.gitbook.io/jetbot/6-ros
