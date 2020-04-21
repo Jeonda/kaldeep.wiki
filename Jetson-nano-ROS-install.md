@@ -57,3 +57,4 @@ code-oss
 
 
 https://robertchoi.gitbook.io/jetbot/6-ros
+https://github.com/dusty-nv/jetson-inference/blob/master/docs/building-repo-2.md
