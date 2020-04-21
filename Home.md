@@ -89,6 +89,15 @@ sudo ./install_geographiclib_datasets.sh
 
 
 sudo apt-get install ros-melodic-mavros ros-melodic-mavros-extras
+
+mkdir -p ~/catkin_ws/src
+cd ~/catkin_ws
+catkin init
+
+catkin build
+sudo apt-get install python-catkin-tools python-rosinstall-generator -y
+wstool init ~/catkin_ws/src
+
 rosinstall_generator --rosdistro melodic mavlink | tee /tmp/mavros.rosinstall
 rosinstall_generator --upstream mavros | tee -a /tmp/mavros.rosinstall
 wstool merge -t src /tmp/mavros.rosinstall
@@ -97,11 +106,6 @@ rosdep install --from-paths src --ignore-src -y
 ./src/mavros/mavros/scripts/install_geographiclib_datasets.sh
 
 
-mkdir -p ~/catkin_ws/src
-cd ~/catkin_ws
-catkin init
-wstool init src
-catkin build
 
 Serial 설정 확인
 sudo gedit /opt/ros/melodic/share/mavros/launch/px4.launch 
