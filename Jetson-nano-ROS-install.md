@@ -59,5 +59,5 @@ code-oss
 https://robertchoi.gitbook.io/jetbot/6-ros
 https://github.com/dusty-nv/jetson-inference/blob/master/docs/building-repo-2.md
 
-system is running out of memory   overloading 
+system is running out of memory   overloading ::: catkin build -j1
 https://answers.ros.org/question/336600/catkin-build-gets-stuck-while-building-mavros/
