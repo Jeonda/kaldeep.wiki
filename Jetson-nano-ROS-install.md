@@ -65,4 +65,5 @@ https://answers.ros.org/question/336600/catkin-build-gets-stuck-while-building-m
 make -j코어수 옵션 사용해서 컴파일
 cpu core 개수 
 make -j1
+$ cat /proc/cpuinfo
 
