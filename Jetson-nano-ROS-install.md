@@ -61,3 +61,8 @@ https://github.com/dusty-nv/jetson-inference/blob/master/docs/building-repo-2.md
 
 system is running out of memory   overloading ::: catkin build -j1
 https://answers.ros.org/question/336600/catkin-build-gets-stuck-while-building-mavros/
+
+make -j코어수 옵션 사용해서 컴파일
+cpu core 개수 
+make -j1
+
