@@ -121,7 +121,7 @@ Terminal #2
 $cd src/Firmware
 $make px4_sitl_default gazebo
 Terminal #3
-$source ~/catkin_ws/devel/setup.bash
+$source ~/catkin_ws/devel/setup.bash   //컴파일 후 catkin 빌드 시스템과 관련된 환경 파일을 불러온다.
 $roslaunch modudculab_ros ctrl_pos_gazebo.launch fcu_url:="udp://:14540@127.0.0.1:14557"
 catkin build modudculab_ros
 
