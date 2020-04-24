@@ -28,3 +28,7 @@ stty 115200 < /dev/ttyS0
 mavlink qgroundcontrol setting !!
 mavlink0 - TEL1 (GCS )
 mavlink1 - TEL2 jetson nano (57600)
+
+
+$ sudo apt-get install ssh
+$ ssh ngle@192.160.0.10
