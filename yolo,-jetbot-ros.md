@@ -14,7 +14,7 @@ sudo gedit YoloObjectDetector.cpp
 Line 144 : imageSubscriber_ = imageTransport_.subscribe("/jetbot_camera/raw", cameraQueueSize, &YoloObjectDetector::cameraCallback, this);
   objectPublisher_ =
 
-
+$roslaunch darknet_ros darknet_ros.launch
 
 https://github.com/dusty-nv/jetbot_ros
 $rosrun jetbot_ros jetbot_camera
