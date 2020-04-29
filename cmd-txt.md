@@ -58,7 +58,7 @@ modified offboard_drone file
 flight
 
 
-
+ssh djeon@10.160.17.253
 
 
 
