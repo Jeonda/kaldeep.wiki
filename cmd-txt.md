@@ -32,7 +32,7 @@ $ sudo apt-get install ros-melodic-image-view
 $ rosrun image_view image_view image:=/jetbot_camera/raw
 
 
-
+offboard 에서 실행되는 명령어 순서
 terminal #1
 sudo chmod 666 /dev/ttyTHS1
 roslaunch mavros px4.launch
@@ -67,4 +67,32 @@ sudo nvpmodel -m1 : 5w mode
 
 
 
+gazebo SITL 에서 실행되는 명령어 순서
+Terminal #1
+$roscore
+Terminal #2
+$cd src/Firmware
+$make px4_sitl_default gazebo
+Terminal #3
+$roslaunch modudculab_ros ctrl_pos_gazebo.launch fcu_url:="udp://:14540@127.0.0.1:14557"
+catkin build offboard_drone
+roslaunch offboard_drone offboard_node
+Terminal #4 command
+$rosrun mavros mavsafety arm
+$rosrun mavros mavsys mode -c OFFBOARD
 
+jetsonnano - gazebo SITL 에서 실행되는 명령어 순서
+linux computer
+terminal #1
+cd src/Firmware
+no_sim=1 make px4_sitl_default gazebo
+terminal #2
+cd src/Firmware
+source Tools/setup_gazebo.bash $(pwd) $(pwd)/build/px4_sitl_default
+roslaunch gazebo_ros empty_world.launch world_name:=$(pwd)/Tools/sitl_gazebo/worlds/iris.world
+
+jetsonnano 
+terminal #1
+roslaunch mavros px4.launch fcu_url:="udp://:14540@10.160.17.42:14580"
+terminal #2
+오프모드 런치 / 카메라 런치 / 딥러닝 모델 런치 ~
