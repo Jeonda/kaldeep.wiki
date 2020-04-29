@@ -65,6 +65,15 @@ nvpmdodel -q  : current power mode   cpu core4
 sudo nvpmodel -m0  : power max when using adapter 5v, 4A   cpu core2
 sudo nvpmodel -m1 : 5w mode
 
+To disable GUI on boot, run:
+$sudo systemctl set-default multi-user.target
+To enable GUI again issue the command:
+$sudo systemctl set-default graphical.target
+To start Gui session on a system without a current GUI just execute:
+$sudo systemctl start gdm3.service
+memory check
+$ free -m
+
 
 
 gazebo SITL 에서 실행되는 명령어 순서
