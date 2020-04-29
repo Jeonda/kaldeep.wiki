@@ -60,7 +60,10 @@ flight
 
 ssh djeon@10.160.17.253
 
-
+jetson nano power model
+nvpmdodel -q  : current power mode
+sudo nvpmodel -m0  : power max when using adapter 5v, 4A
+sudo nvpmodel -m1 : 5w mode
 
 
 
