@@ -1,34 +1,67 @@
 sudo gedit /opt/ros/melodic/share/mavros/launch/px4.launch
 
-sudo chmod 666 /dev/ttyUSB0   or   sudo chmod 666 /dev/ttyTHS1   or   sudo chmod 666 /dev/ttyTHS2
+
+sudo chmod 777 /dev/ttyACM0
+sudo chmod 666 /dev/ttyUSB0 or sudo chmod 666 /dev/ttyTHS1 or sudo chmod 666 /dev/ttyTHS2 
+sudo chmod 666 /dev/ttyTHS1
 roslaunch mavros px4.launch
 
-catkin clean
-catkin_make  
+catkin clean catkin_make
 //catkin_make offboard_drone
 
-rostopic list 
-rostopic echo /mavros/imu/data
+rostopic list rostopic echo /mavros/imu/data
 
-rosrun offboard_drone offboard_node
+source ~/catkin_ws/devel/setup.bash
+rosrun offboard_drone offboard_node   // when flight test, use this cmd cause of launch file
+roslaunch offboard_drone offboard_node.launch
 
 roslaunch modudculab_ros ctrl_pos_gazebo.launch
 
+ifconfig 172.20.10.9
 
-ifconfig
-172.20.10.9
+available serial port dmesg |grep tty cat /dev/ttyTHS2
 
-available serial port
-dmesg |grep tty
-cat /dev/ttyTHS2
+[speed] < [serial port] stty 115200 < /dev/ttyS0
 
-[speed] < [serial port]
-stty 115200 < /dev/ttyS0
+mavlink qgroundcontrol setting !! mavlink0 - TEL1 (GCS ) mavlink1 - TEL2 jetson nano (57600)
 
-mavlink qgroundcontrol setting !!
-mavlink0 - TEL1 (GCS )
-mavlink1 - TEL2 jetson nano (57600)
+$ roscore
+$ rosrun jetbot_ros jetbot_camera
+# first open a new terminal
+$ sudo apt-get install ros-melodic-image-view
+$ rosrun image_view image_view image:=/jetbot_camera/raw
 
 
-$ sudo apt-get install ssh
-$ ssh ngle@192.160.0.10
+
+terminal #1
+sudo chmod 666 /dev/ttyTHS1
+roslaunch mavros px4.launch
+terminal #2
+cd catkin_ws/
+source ~/catkin_ws/devel/setup.bash
+rosrun offboard_drone offboard_node
+terminal #3
+source ~/catkin_ws/devel/setup.bash
+rosrun jetbot_ros jetbot_camera
+terminal #4
+source ~/catkin_ws/devel/setup.bash
+roslaunch darknet_ros darknet_ros.launch
+terminal #5
+source ~/catkin_ws/devel/setup.bash
+rostopic echo /darknet_ros/bounding_boxes
+
+
+video save
+video location postion cal
+object detection result to ROS
+modified offboard_drone file
+flight
+
+
+
+
+
+
+
+
+
