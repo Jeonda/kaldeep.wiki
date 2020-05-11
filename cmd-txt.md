@@ -105,3 +105,18 @@ terminal #1
 roslaunch mavros px4.launch fcu_url:="udp://:14540@10.160.17.42:14580"
 terminal #2
 오프모드 런치 / 카메라 런치 / 딥러닝 모델 런치 ~
+
+ROS - gazebo SITL 에서 실행되는 명령어 순서
+linux computer
+terminal #1
+cd src/Firmware
+no_sim=1 make px4_sitl_default gazebo
+terminal #2
+cd src/Firmware
+source Tools/setup_gazebo.bash $(pwd) $(pwd)/build/px4_sitl_default
+roslaunch gazebo_ros empty_world.launch world_name:=$(pwd)/Tools/sitl_gazebo/worlds/iris_modified.world
+
+가제보에서 ctrl+t 누르면 가제보 토픽 메세지 볼수있으며 카메라 부분 
+선택하면 이미지를 볼 수 있음
+또는 터미널에서 rostopic echo /iris_modified/usb_cam/image_raw
+(모델에 fpv _camera가 추가되어 있어야함)
