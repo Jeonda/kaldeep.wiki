@@ -135,3 +135,6 @@ terminal #2
 cd src/Firmware
 source Tools/setup_gazebo.bash $(pwd) $(pwd)/build/px4_sitl_default
 roslaunch gazebo_ros empty_world.launch world_name:=$(pwd)/Tools/sitl_gazebo/worlds/iris_modified.world
+
+ros topic save
+rosbag record -O subset /turtle1/cmd_vel /turtle1/pose
