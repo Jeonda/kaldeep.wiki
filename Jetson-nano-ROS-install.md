@@ -43,7 +43,7 @@ sudo gedit /opt/ros/melodic/share/mavros/launch/px4.launch
 ttyTHS1:속도 설정
 
 이후 
-sudo chmod666 /dev/ttyTHS1  - 권한설정
+sudo chmod 666 -R /dev/ttyTHS1  - 권한설정
 roslaunch mavros px4.launch - 실행
 rostopic echo /mavros/imu/data - 예시 데이터
 
