@@ -8,6 +8,7 @@ sudo vi /etc/apt/sources.list
 sudo nvpmodel -m0 or -m1
 sudo nvpmodel -q
 
+program Usage
 
 H/W 케이블 연결 http://brisbaneroboticsclub.id.au/connect-nvidia-nano-to-pixhawk/
 
