@@ -5,6 +5,8 @@ sudo vi /etc/apt/sources.list
 
 
 메모리 스왑 필요 함~~ https://opencourse.tistory.com/224 https://www.jetsonhacks.com/2019/04/14/jetson-nano-use-more-memory/
+sudo nvpmodel -m0 or -m1
+sudo nvpmodel -q
 
 
 H/W 케이블 연결 http://brisbaneroboticsclub.id.au/connect-nvidia-nano-to-pixhawk/
