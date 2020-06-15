@@ -4,6 +4,8 @@ sudo vi /etc/apt/sources.list
 :%s/ports-ubuntu/ubuntu
 
 
+메모리 스왑 필요 함~~ https://opencourse.tistory.com/224 https://www.jetsonhacks.com/2019/04/14/jetson-nano-use-more-memory/
+
 
 H/W 케이블 연결 http://brisbaneroboticsclub.id.au/connect-nvidia-nano-to-pixhawk/
 
