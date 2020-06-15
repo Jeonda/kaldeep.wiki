@@ -29,7 +29,7 @@ $ echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
 $ source ~/.bashrc
 
 
-
+moon notebook install beyond~ 
 http://brisbaneroboticsclub.id.au/install-mavros-in-nvidia-nano/
 sudo git clone https://github.com/JetsonHacksNano/installROS.git
 $cd installROS/
