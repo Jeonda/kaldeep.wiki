@@ -43,4 +43,11 @@ make
 
 $rosrun jetbot_ros jetbot_camera
 
+sudo apt-get install libglew-dev
+git clone https://github.com/dusty-nv/jetson-utils.git
+cd jetson-utils
+mkdir build && cd build
+cmake ..
+make
+sudo make install
 
