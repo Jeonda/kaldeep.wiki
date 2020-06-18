@@ -57,3 +57,10 @@ sudo make install
 #Bailey Rotor model + Hybrid Drone 30 ICD
 
 mavlink adding message ! import thing is mavproxy and pymavlink version!
+
+
+>>sudo pip install --upgrade mavproxy
+>>sudo pip uninstall pymavlink
+ardupilot/modules/mavlink/pymavlink
+>>python setup.py install --user
+>> re build~ 
