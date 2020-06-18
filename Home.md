@@ -44,6 +44,7 @@ https://raw.githubusercontent.com/PX4/Devguide/v1.9.0/build_scripts/ubuntu_sim_r
 error 발생시  18.04는 melodic 권장
 sudo apt-get install ros-melodic-geographic-msgs
 sudo apt-get install libgeographic-dev ros-melodic-geographic-msgs
+sudo apt install python-pip
 pip install future
 
 Common Dependencies
