@@ -49,3 +49,11 @@ cd build
 cmake ..
 make -j4
 sudo make install
+
+
+#ArduCopter 3.6.1
+#mavproxy 1.8.19
+#pymavlink 2.4.8
+#Bailey Rotor model + Hybrid Drone 30 ICD
+
+mavlink adding message ! import thing is mavproxy and pymavlink version!
