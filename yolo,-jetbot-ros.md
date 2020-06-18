@@ -9,6 +9,7 @@ $cd catkin_workspace/src/darknet_ros/darknet_ros/yolo_network_config/weights/
 $wget http://pjreddie.com/media/files/yolov2.weights
 $wget http://pjreddie.com/media/files/yolov2-tiny.weights
 
+
 ~/catkin_ws/src/darknet_ros/darknet_ros/src$  
 sudo gedit YoloObjectDetector.cpp
 Line 144 : imageSubscriber_ = imageTransport_.subscribe("/jetbot_camera/raw", cameraQueueSize, &YoloObjectDetector::cameraCallback, this);
@@ -16,7 +17,26 @@ Line 144 : imageSubscriber_ = imageTransport_.subscribe("/jetbot_camera/raw", ca
 
 $roslaunch darknet_ros darknet_ros.launch
 
+##
 https://github.com/dusty-nv/jetbot_ros
+# clone the repo
+$ cd ~/workspace/catkin_ws/src
+$ git clone https://github.com/dusty-nv/jetbot_ros
+# build the package
+$ cd ../    # cd ~/workspace/catkin_ws
+$ catkin_make
+
+##
+https://robertchoi.gitbook.io/jetbot/6-ros
+git clone -b onnx https://github.com/dusty-nv/jetson-inference
+cd jetson-inference
+git submodule update --init
+mkdir build
+cd build
+cmake ../
+make
+
+
 $rosrun jetbot_ros jetbot_camera
 
 
