@@ -29,6 +29,8 @@ $ catkin_make
 ##
 https://robertchoi.gitbook.io/jetbot/6-ros
 git clone -b onnx https://github.com/dusty-nv/jetson-inference
+git clone https://github.com/dusty-nv/jetson-utils
+
 cd jetson-inference
 git submodule update --init
 mkdir build
