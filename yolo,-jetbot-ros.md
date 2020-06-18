@@ -33,6 +33,8 @@ cd jetson-inference
 git submodule update --init
 mkdir build
 cd build
+(sudo apt install libqt4-dev, sudo apt install libglew-dev)
+
 cmake ../
 make
 
