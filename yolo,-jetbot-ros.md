@@ -9,6 +9,7 @@ $cd catkin_workspace/src/darknet_ros/darknet_ros/yolo_network_config/weights/
 $wget http://pjreddie.com/media/files/yolov2.weights
 $wget http://pjreddie.com/media/files/yolov2-tiny.weights
 
+https://noel-embedded.tistory.com/1046
 
 ~/catkin_ws/src/darknet_ros/darknet_ros/src$  
 sudo gedit YoloObjectDetector.cpp
