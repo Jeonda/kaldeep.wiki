@@ -39,6 +39,7 @@ sudo apt-get install ros-melodic-mavros ros-melodic-mavros-extras
 wget https://raw.githubusercontent.com/mavlink/mavros/master/mavros/scripts/install_geographiclib_datasets.sh
 sudo chmod 777 ./install_geographiclib_datasets.sh
 sudo ./install_geographiclib_datasets.sh
+
 jetson nano mavros install
 https://dev.px4.io/v1.9.0/kr/ros/mavros_installation.html
 
