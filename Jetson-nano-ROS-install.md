@@ -32,16 +32,15 @@ $ source ~/.bashrc
 moon notebook install beyond~ 
 http://brisbaneroboticsclub.id.au/install-mavros-in-nvidia-nano/
 sudo git clone https://github.com/JetsonHacksNano/installROS.git
-$cd installROS/
-$./installROS.sh -p ros-melodic-desktop -p ros-melodic-rgbd-launch
-$cd
-$sudo apt-get install ros-melodic-mavros ros-melodic-mavros-extras
+cd installROS/
+./installROS.sh -p ros-melodic-desktop -p ros-melodic-rgbd-launch
+cd
+sudo apt-get install ros-melodic-mavros ros-melodic-mavros-extras
 wget https://raw.githubusercontent.com/mavlink/mavros/master/mavros/scripts/install_geographiclib_datasets.sh
 sudo chmod 777 ./install_geographiclib_datasets.sh
 sudo ./install_geographiclib_datasets.sh
-
 jetson nano mavros install
-https://dev.px4.io/v1.9.0/en/ros/mavros_installation.html
+https://dev.px4.io/v1.9.0/kr/ros/mavros_installation.html
 
 sudo gedit /opt/ros/melodic/share/mavros/launch/px4.launch 
 ttyTHS1:속도 설정
