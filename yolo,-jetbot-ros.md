@@ -1,13 +1,13 @@
 yolo and jetbot_camera node 
 
 jetbot ㅇㅔ서 ros_deep_learning , jetbot-inference, jetbot_ros  설치하면 됨https://github.com/leggedrobotics/darknet_ros
-$catkin_ws/src
-$git clone --recursive https://github.com/leggedrobotics/darknet_ros.git
-$cd ..
-$catkin build darknet_ros -DCMAKE_BUILD_TYPE=Release
-$cd catkin_workspace/src/darknet_ros/darknet_ros/yolo_network_config/weights/
-$wget http://pjreddie.com/media/files/yolov2.weights
-$wget http://pjreddie.com/media/files/yolov2-tiny.weights
+ cd catkin_ws/src
+git clone --recursive https://github.com/leggedrobotics/darknet_ros.git
+cd ..
+catkin build darknet_ros -DCMAKE_BUILD_TYPE=Release
+cd catkin_workspace/src/darknet_ros/darknet_ros/yolo_network_config/weights/
+wget http://pjreddie.com/media/files/yolov2.weights
+wget http://pjreddie.com/media/files/yolov2-tiny.weights
 
 https://noel-embedded.tistory.com/1046
 https://pinkwink.kr/1256
