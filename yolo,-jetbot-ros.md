@@ -10,6 +10,8 @@ $wget http://pjreddie.com/media/files/yolov2.weights
 $wget http://pjreddie.com/media/files/yolov2-tiny.weights
 
 https://noel-embedded.tistory.com/1046
+https://pinkwink.kr/1256
+sudo apt-get install ros-melodic-cv-bridge
 
 ~/catkin_ws/src/darknet_ros/darknet_ros/src$  
 sudo gedit YoloObjectDetector.cpp
