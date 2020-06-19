@@ -64,3 +64,5 @@ mavlink adding message ! import thing is mavproxy and pymavlink version!
 ardupilot/modules/mavlink/pymavlink
 >>python setup.py install --user
 >> re build~ 
+
+daejeon location // 
