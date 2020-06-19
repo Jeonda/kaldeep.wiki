@@ -70,3 +70,6 @@ cpu core 개수 jetson nano 4
 make -j4
 $ cat /proc/cpuinfo
 
+
+opencv
+https://e3jake.tistory.com/38
