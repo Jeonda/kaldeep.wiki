@@ -39,7 +39,7 @@ cd build
 
 cmake ../
 make
-
+sudo make install
 
 $rosrun jetbot_ros jetbot_camera
 
