@@ -59,10 +59,27 @@ sudo make install
 mavlink adding message ! import thing is mavproxy and pymavlink version!
 
 
+
+
+
+
+
+ardupilot 3.6.1 install 순서
+
+ardupilot/tools/autotest/default_params
+gazebo-iris.param --> FRAME_CALSS 4  (octa quad tyep)
+
+ardupilot/tools/autotest/locations.txt
+daejeon location //  Daejeon=36.4013942,127.3886591,80,0
+
+ardupilot 최신 설치후 3.6.1로 다시 설치
+GCS_mavlink/gcs_common.cpp 파일 수정
+GCS_mavlink/gcs.h 파일 수정
+ardupilot/modules/mavlink/message_definitions/v1.0/common.xml 파일 수정
 >>sudo pip install --upgrade mavproxy
 >>sudo pip uninstall pymavlink
 ardupilot/modules/mavlink/pymavlink
 >>python setup.py install --user
 >> re build~ 
 
-daejeon location // 
+
