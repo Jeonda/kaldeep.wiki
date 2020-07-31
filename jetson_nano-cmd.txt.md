@@ -140,3 +140,26 @@ when running the offboard-pixhawk, please delete export master uri or ip in bash
 
 320 * 240 video
 width height
+
+
+
+1pc linux에서 실행하기
+#linux computer
+terminal #1
+cd src/Firmware
+no_sim=1 make px4_sitl_default gazebo
+terminal #2
+cd src/Firmware
+source Tools/setup_gazebo.bash $(pwd) $(pwd)/build/px4_sitl_default
+roslaunch gazebo_ros empty_world.launch world_name:=$(pwd)/Tools/sitl_gazebo/worlds/iris_modified.world
+
+terminal #1
+roslaunch mavros px4.launch fcu_url:="udp://:14540@127.0.0.1:14580"
+terminal #2
+오프모드 런치 / 딥러닝 모델 런치 ~ (image raw 경로 수정 하고 darknet_ros 다시 빌드하여 실행, "/iris_fpv_cam/usb_cam/image_raw")
+cd catkin_ws/
+source ~/catkin_ws/devel/setup.bash
+rosrun offboard_drone offboard_node
+terminal #3
+source ~/catkin_ws/devel/setup.bash
+roslaunch darknet_ros darknet_ros.launch
