@@ -22,7 +22,7 @@ export PATH=/usr/lib/ccache:$PATH
 
 #terminal  1
 gazebo --verbose worlds/iris_arducopter_runway.world
-gazebo --verbose worlds/kus_hd30.world
+gazebo --verbose worlds/kus_hd3.world
 #terminal  2
 cd ~/ardupilot/ArduCopter
 ../Tools/autotest/sim_vehicle.py -f gazebo-iris --console --map --out 10.160.17.33
@@ -82,5 +82,14 @@ ardupilot/modules/mavlink/message_definitions/v1.0/common.xml 파일 수정
 ardupilot/modules/mavlink/pymavlink
 >>python setup.py install --user
 >> re build~ 
+
+
+gst camera & gimbal model 
+need gst pacakage and opencv 
+sudo apt-get install gstreamer1.0-*
+sudo apt-get install libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev 
+sudo apt-get purge  libopencv* python-opencv
+
+
 
 
