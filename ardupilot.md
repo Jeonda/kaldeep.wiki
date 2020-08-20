@@ -82,7 +82,7 @@ ardupilot/modules/mavlink/message_definitions/v1.0/common.xml 파일 수정
 ardupilot/modules/mavlink/pymavlink
 >>python setup.py install --user
 >> re build~ 
-
+sudo pip install --upgrade mavproxy
 
 gst camera & gimbal model 
 need gst pacakage and opencv 
