@@ -91,6 +91,9 @@ sudo apt-get install libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev
 
 https://developer-thislee.tistory.com/15
 https://ghostweb.tistory.com/823
+sudo /bin/bash -c 'echo "/usr/local/lib" > /etc/ld.so.conf.d/opencv.conf'
+sudo ldconfig
+
 
 qt program
 sudo apt-get install libqt5-default
