@@ -51,18 +51,13 @@ cmake ..
 make -j4
 sudo make install
 
-
+pip list
 #ArduCopter 3.6.1
 #mavproxy 1.8.19
 #pymavlink 2.4.8
 #Bailey Rotor model + Hybrid Drone 30 ICD
 
 mavlink adding message ! import thing is mavproxy and pymavlink version!
-
-
-
-
-
 
 
 ardupilot 3.6.1 install 순서
@@ -79,10 +74,14 @@ GCS_mavlink/gcs.h 파일 수정
 ardupilot/modules/mavlink/message_definitions/v1.0/common.xml 파일 수정
 >>sudo pip install --upgrade mavproxy
 >>sudo pip uninstall pymavlink
-ardupilot/modules/mavlink/pymavlink
+cd ardupilot/modules/mavlink/pymavlink
 >>python setup.py install --user
 >> re build~ 
 sudo pip install --upgrade mavproxy
+sudo pip install mavproxy==1.8.19
+setup.py ==> pymavlink version modified to 2.4.8
+
+
 
 gst camera & gimbal model 
 need gst pacakage and opencv 
