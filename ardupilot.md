@@ -3,8 +3,10 @@ Ardupilot Version
 sudo git clone https://github.com/ArduPilot/ardupilot.git
 sudo chmod 777 -R ardupilot
 cd ardupilot
+git checkout Copter-3.6.1
 git submodule update --init --recursive
 Tools/environment_install/install-prereqs-ubuntu.sh -y
+
 
 sudo git clone -b Copter-3.6.1 https://github.com/ArduPilot/ardupilot.git
 sudo chmod 777 -R ardupilot
@@ -72,15 +74,17 @@ ardupilot 최신 설치후 3.6.1로 다시 설치
 GCS_mavlink/gcs_common.cpp 파일 수정
 GCS_mavlink/gcs.h 파일 수정
 ardupilot/modules/mavlink/message_definitions/v1.0/common.xml 파일 수정
->>sudo pip install --upgrade mavproxy
->>sudo pip uninstall pymavlink
+sudo pip install --upgrade mavproxy
+sudo pip uninstall pymavlink
 cd ardupilot/modules/mavlink/pymavlink
->>python setup.py install --user
->> re build~ 
+python setup.py install --user
+ 
 sudo pip install --upgrade mavproxy
 sudo pip install mavproxy==1.7.7
+sudo pip install pymavlink==2.3.2
 setup.py ==> pymavlink version modified to 2.2.21
-
+#mavproxy 1.8.19
+#pymavlink 2.4.8
 
 
 gst camera & gimbal model 
