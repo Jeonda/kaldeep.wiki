@@ -78,8 +78,8 @@ cd ardupilot/modules/mavlink/pymavlink
 >>python setup.py install --user
 >> re build~ 
 sudo pip install --upgrade mavproxy
-sudo pip install mavproxy==1.8.19
-setup.py ==> pymavlink version modified to 2.4.8
+sudo pip install mavproxy==1.7.7
+setup.py ==> pymavlink version modified to 2.2.21
 
 
 
