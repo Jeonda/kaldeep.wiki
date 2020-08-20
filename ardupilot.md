@@ -88,7 +88,8 @@ gst camera & gimbal model
 need gst pacakage and opencv 
 sudo apt-get install gstreamer1.0-*
 sudo apt-get install libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev 
-sudo apt-get purge  libopencv* python-opencv
+
+https://ghostweb.tistory.com/823
 
 
 
