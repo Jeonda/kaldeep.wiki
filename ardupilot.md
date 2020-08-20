@@ -89,7 +89,11 @@ need gst pacakage and opencv
 sudo apt-get install gstreamer1.0-*
 sudo apt-get install libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev 
 
+https://developer-thislee.tistory.com/15
 https://ghostweb.tistory.com/823
+
+qt program
+sudo apt-get install libqt5-default
 
 
 
