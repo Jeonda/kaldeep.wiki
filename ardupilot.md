@@ -27,7 +27,7 @@ gazebo --verbose worlds/iris_arducopter_runway.world
 gazebo --verbose worlds/kus_hd3.world
 #terminal  2
 cd ~/ardupilot/ArduCopter
-../Tools/autotest/sim_vehicle.py -f gazebo-iris --console --map --out 10.160.17.33
+../Tools/autotest/sim_vehicle.py -f gazebo-iris --console --out 10.160.17.33:14553
 ../Tools/autotest/sim_vehicle.py -f coaxcopter -L --console --map
 
 mission planner  : output add 10.160.17.33:14553
