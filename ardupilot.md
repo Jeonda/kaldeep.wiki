@@ -3,7 +3,7 @@ Ardupilot Version
 sudo git clone https://github.com/ArduPilot/ardupilot.git
 sudo chmod 777 -R ardupilot
 cd ardupilot
-git checkout Copter-3.6.1
+git checkout -b Copter-3.7
 git submodule update --init --recursive
 Tools/environment_install/install-prereqs-ubuntu.sh -y
 
