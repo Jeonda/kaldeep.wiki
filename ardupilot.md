@@ -104,3 +104,57 @@ sudo apt-get install libqt5-default
 
 
 
+https://camera-manager.dronecode.org/en/guide/overview.html
+sudo apt-get update -y
+sudo apt-get install git autoconf libtool python-pip -y
+sudo apt-get install gstreamer-1.0 \
+    libgstreamer-plugins-base1.0-dev \
+    libgstrtspserver-1.0-dev -y
+## Required python packages
+sudo pip2 -q install -U future
+# Avahi
+sudo apt-get install libavahi-client-dev libavahi-core-dev libavahi-glib-dev -y
+
+git clone https://github.com/Dronecode/camera-manager.git
+cd camera-manager
+git submodule update --init --recursive
+
+./autogen.sh && ./configure --enable-mavlink --enable-avahi --enable-gazebo
+
+Serve the sample Camera Definition Files:
+Open a new terminal to /samples/def
+Enter the following command to start the server on the default port (8000):
+python -m SimpleHTTPServer
+Run DCM, specifying the Gazebo configuration file:
+./dcm -c samples/config/gazebo.conf
+
+gazebo.conf
+
+[mavlink]
+port=14550
+broadcast_addr=127.0.0.255
+rtsp_server_addr=10.160.17.42
+system_id=1
+[uri]
+gazebo=http://127.0.0.1:8000/camera-def-gazebo.xml
+[imgcap]
+width=640
+height=480
+format=2
+location=/tmp/
+[vidcap]
+width=640
+height=480
+framerate=25
+bitrate=1000
+encoder=3
+format=1
+location=/tmp/
+[gazebo]
+camtopic=~/kus_hd3/kus_hd3_/kus_hd3/cgo3_camera_link/camera/image
+[rtsp]
+pipeline=appsrc name=mysrc ! videoconvert ! video/x-raw, format=YUY2 ! jpegenc ! rtpjpegpay  name=pay0
+
+rtsp://10.160.17.42:8554/gazebo
+
+
