@@ -118,6 +118,7 @@ sudo apt-get install libavahi-client-dev libavahi-core-dev libavahi-glib-dev -y
 git clone https://github.com/Dronecode/camera-manager.git
 cd camera-manager
 git submodule update --init --recursive
+make
 
 ./autogen.sh && ./configure --enable-mavlink --enable-avahi --enable-gazebo
 
