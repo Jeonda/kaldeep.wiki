@@ -6,6 +6,8 @@ cd ardupilot
 git checkout -b Copter-3.7
 git submodule update --init --recursive
 Tools/environment_install/install-prereqs-ubuntu.sh -y
+or 
+Tools/scripts/install-prereqs-ubuntu.sh -y
 
 
 sudo git clone -b Copter-3.6.1 https://github.com/ArduPilot/ardupilot.git
@@ -157,4 +159,8 @@ pipeline=appsrc name=mysrc ! videoconvert ! video/x-raw, format=YUY2 ! jpegenc !
 
 rtsp://10.160.17.42:8554/gazebo
 
+
+
+
+.gazebo/models make a folder 'models'
 
