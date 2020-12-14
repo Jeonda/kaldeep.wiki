@@ -47,6 +47,7 @@ sudo sh -c 'echo "deb http://packages.osrfoundation.org/gazebo/ubuntu-stable `ls
 wget http://packages.osrfoundation.org/gazebo.key -O - | sudo apt-key add -
 sudo apt update
 sudo apt install gazebo9 libgazebo9-dev
+
 git clone https://github.com/khancyr/ardupilot_gazebo
 cd ardupilot_gazebo
 mkdir build
