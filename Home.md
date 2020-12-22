@@ -11,8 +11,8 @@ https://askubuntu.com/questions/1043337/ubuntu-18-04-login-screen-display-settin
 sudo cp ~/.config/monitors.xml ~gdm/.config/monitors.xml
 sudo chown gdm:gdm ~gdm/.config/monitors.xml
 
-
-
+해상도 안맞을때
+install 에서 e 눌러 splash -- 대신 splash nomodeset 작성후 F10
 
 QgroundControl linux 버전 설치후 에러
 https://docs.qgroundcontrol.com/en/getting_started/download_and_install.html
