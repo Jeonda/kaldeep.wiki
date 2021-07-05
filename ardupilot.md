@@ -167,3 +167,5 @@ rtsp://10.160.17.42:8554/gazebo
 
 .gazebo/models make a folder 'models'
 
+arm uncheck all
+
