@@ -37,8 +37,12 @@ make dir src
 git clone https://github.com/PX4/Firmware.git
 
 make clean
-git submodule update --init --recursive
 
+mkdir src
+git clone https://github.com/PX4/Firmware.git
+cd Firmware
+git submodule update --init --recursive
+make px4_sitl_default
 
 git describe --always --tags
 git checkout v1.9.0
