@@ -320,10 +320,12 @@ source ~/.bashrc
 make clean source ~/.bashrc
 
 git checkout v1.8.2
-git submodule --init --recursive
+git submodule update --init --recursive
 make posix_sitl_ekf2 none_iris
+make px4_sitl_default none_iris
 
 https://github.com/microsoft/WSL/issues/3368
 
-
+ver network problem. .. 1.5.0
+https://github.com/microsoft/AirSim/issues/2413
 
